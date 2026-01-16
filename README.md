@@ -49,5 +49,5 @@ Seçiminizi yaparak ilgili işlemi gerçekleştirebilirsiniz.
 
 ## Geliştirici
 
-- **Ad Soyad:** Emrah SARIÇİÇEK
-- **Öğrenci Numarası:** BIP2033 (1. section - 50)
+- **Ad Soyad:** Ahmet Sarp Kaya
+- **Öğrenci Numarası:** 20240108017
